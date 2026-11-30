@@ -1,35 +1,30 @@
-# GTA VI Performance Profiles — v0.4
+# GTA VI Performance Profiles — v0.5 (development)
 
 **English** | [Español](README.es.md)
 
-**Performance. Balanced. Fidelity. Choose your graphics mode.**
+**Ultra Performance. Performance. Balanced. Fidelity. Choose your graphics mode.**
 
 Curated, expanded and maintained by **ViralDoom**, powered by community-developed patches.
 
-[![Standard](https://img.shields.io/badge/Standard-40_patches-239b78)](#standard-edition) [![Experimental](https://img.shields.io/badge/Experimental-95_patches-527fc5)](#experimental-edition) ![PS5](https://img.shields.io/badge/PS5_%2F_PS5_Pro-PPSA38500-263447) ![Version](https://img.shields.io/badge/Game-01.002.001-263447)
+[![Standard](https://img.shields.io/badge/Standard-50_patches-239b78)](#standard-edition) [![Experimental](https://img.shields.io/badge/Experimental-101_patches-527fc5)](#experimental-edition) ![PS5](https://img.shields.io/badge/PS5_%2F_PS5_Pro-PPSA38500-263447) ![Version](https://img.shields.io/badge/Game-01.002.001-263447)
 
 A community-built XML collection for compatible homebrew-enabled PS5 and PS5 Pro consoles. Choose a complete profile instead of manually combining frame-rate, resolution and graphics patches. Standard keeps the menu focused; Experimental opens the full tuning and benchmark toolkit.
 
-| **Performance** | **Balanced** | **Fidelity** |
-| :---: | :---: | :---: |
-| **60 FPS target** | **40 FPS target** | **40 FPS target** |
-| 1080p internal | 1296p internal | 1440p internal |
-| 60 / 120 Hz | 120 Hz | 120 Hz |
-| Prioritize fluidity | Balance clarity and speed | Prioritize detail at 40 FPS |
+![Four profile families](docs/en/profile-families.svg)
 
 > **Compatibility and testing:** FPS and resolution are targets, not verified guarantees. Standard is a curated edition, not a certification of stability. The new Pro Graphics profiles, universal resolution patches and high-resolution memory changes still require hardware validation. The collection is intended for offline story-mode testing; back up saves.
 
-## Development: Ultra Performance (720p)
+## v0.5 development: Ultra Performance
 
-A separate PS5 Pro test build compares 720p / 60 FPS with Base Graphics using PSSR and TAA2U, at 60 Hz or 120 Hz. It is not included in the published v0.4 editions. Its purpose is to measure frame-rate stability against the equivalent 1080p Performance profiles; 60 FPS is a target, not a guarantee.
+Ten 720p / 60 FPS target profiles are included in the development XMLs: two for PS5 Base, four PS5 Pro Base Graphics, and four PS5 Pro Pro Graphics. Main profiles are ordered by family, graphics preset, TAA2U before PSSR, and 60 Hz before 120 Hz. Four equivalent former Experimental 720p profiles were relocated; benchmarks and standalone resolution controls are retained. Hardware validation remains pending.
 
-[Historical v0.3 documentation](docs/versions/v0.3.md) · [v0.4 release](https://github.com/ViralDoom/gta-vi-ps5-patches/releases/tag/v0.4)
+[Historical v0.3 documentation](docs/versions/v0.3.md) · [Published v0.4 release](https://github.com/ViralDoom/gta-vi-ps5-patches/releases/tag/v0.4)
 
 ## Downloads
 
-[Standard ZIP and Experimental ZIP — v0.4 release](https://github.com/ViralDoom/gta-vi-ps5-patches/releases/tag/v0.4)
+[Previous public download — v0.4 release](https://github.com/ViralDoom/gta-vi-ps5-patches/releases/tag/v0.4)
 
-The root `PPSA38500.xml` is historical v0.3; use the v0.4 edition links below instead.
+The root `PPSA38500.xml` is historical v0.3; use the versioned edition links below instead.
 
 ## Contents
 
@@ -49,15 +44,15 @@ The root `PPSA38500.xml` is historical v0.3; use the v0.4 edition links below in
 
 | | Standard | Experimental |
 |---|---:|---:|
-| Patches | 40 | 95 |
-| Complete profiles | 20 | 38 |
+| Patches | 50 | 101 |
+| Complete profiles | 30 | 44 |
 | Categories | 6 | 15 |
-| XML write entries | 480 | 1,277 |
+| XML write entries | 684 | 1,365 |
 | Benchmark profiles | — | 7 |
 | Custom resolution / graphics controls | — | Included |
 | 1620p–1800p heap modifications | — | Included |
 
-Standard includes the core performance modes, visual enhancements, gameplay options and fixes. Experimental is a superset (55 additional patches), not an add-on. Install **one** edition only. Both use the filename `PPSA38500.xml`.
+Standard includes the core performance modes, visual enhancements, gameplay options and fixes. Experimental is a superset (51 additional patches), not an add-on. Install **one** edition only. Both use the filename `PPSA38500.xml`.
 
 - [Standard XML](editions/standard/PPSA38500.xml)
 - [Experimental XML](editions/experimental/PPSA38500.xml)
@@ -66,10 +61,10 @@ Standard includes the core performance modes, visual enhancements, gameplay opti
 
 | Category | Standard | Experimental |
 |---|---:|---:|
-| Main Profiles - PS5 Base | 4 | 4 |
-| Main Profiles - PS5 Pro | 16 | 17 |
-| Experimental Profiles - PS5 Base | — | 4 |
-| Experimental Profiles - PS5 Pro | — | 6 |
+| Main Profiles - PS5 Base | 6 | 6 |
+| Main Profiles - PS5 Pro | 24 | 25 |
+| Experimental Profiles - PS5 Base | — | 2 |
+| Experimental Profiles - PS5 Pro | — | 4 |
 | Developer & Benchmark - PS5 Pro | — | 7 |
 | Frame Rate | — | 5 |
 | Resolution | — | 8 |
@@ -81,7 +76,7 @@ Standard includes the core performance modes, visual enhancements, gameplay opti
 | World and Traffic | — | 1 |
 | Cheats and Sandbox | 1 | 1 |
 | Fixes and Utilities | 8 | 8 |
-| **TOTAL** | **40** | **95** |
+| **TOTAL** | **50** | **101** |
 
 [Standard full index](#standard-edition) · [Experimental full index](#experimental-edition)
 
@@ -89,9 +84,11 @@ Standard includes the core performance modes, visual enhancements, gameplay opti
 
 | Console | Family | Internal target | FPS target | Upscaling | Display |
 |---|---|---:|---:|---|---|
+| PS5 | Ultra Performance | 720p | 60 | TAA2U | 60 or 120 Hz |
 | PS5 | Performance | 1080p | 60 | TAA2U | 60 or 120 Hz |
 | PS5 | Balanced | 1296p | 40 | TAA2U | 120 Hz |
 | PS5 | Fidelity | 1440p | 40 | TAA2U | 120 Hz |
+| PS5 Pro | Ultra Performance Base / Pro | 720p | 60 | TAA2U or PSSR | 60 or 120 Hz |
 | PS5 Pro | Performance Base / Pro | 1080p | 60 | PSSR or TAA2U | 60 or 120 Hz |
 | PS5 Pro | Balanced Base / Pro | 1296p | 40 | PSSR or TAA2U | 120 Hz |
 | PS5 Pro | Fidelity Base / Pro | 1440p | 40 | PSSR or TAA2U | 120 Hz |
@@ -130,8 +127,6 @@ The Base preset implementations come from Criminal and Raul; the independent TAA
 
 ![Standard internal resolution table with relative pixel bars](docs/en/resolution-standard-table.svg)
 
-[Original bar chart](docs/resolution-standard.svg)
-
 <details>
 <summary>Accessible numeric table</summary>
 
@@ -140,6 +135,7 @@ The Base preset implementations come from Criminal and Raul; the independent TAA
 | 1440p | 2560×1440 | 3.686 | 66.67% | 44.44% | 100.00% | Fidelity |
 | 1296p | 2304×1296 | 2.986 | 60.00% | 36.00% | 81.00% | Balanced |
 | 1080p | 1920×1080 | 2.074 | 50.00% | 25.00% | 56.25% | Performance |
+| 720p | 1280×720 | 0.922 | 33.33% | 11.11% | 25.00% | Ultra Performance |
 
 </details>
 
@@ -194,7 +190,7 @@ The Base preset implementations come from Criminal and Raul; the independent TAA
 
 ## Screenshots and benchmarks
 
-Real screenshots and measured results are welcome. No gameplay screenshots or measured comparative charts are included in this release; the resolution charts above are mathematical illustrations.
+Real screenshots and measured results are welcome. No gameplay screenshots or measured comparative charts are included in this development build; the resolution charts above are mathematical illustrations.
 
 | Planned capture | Configuration | What to compare |
 |---|---|---|
@@ -210,43 +206,53 @@ Record console model, game version, exact profile name, output resolution, refre
 
 ## Standard Edition
 
-Full index in XML order. IDs are local to this edition; names, descriptions and credits are derived from the file. Select the category to inspect every entry. Write counts refer to XML `Line` elements, not CPU instruction counts.
+[Development XML](editions/standard/PPSA38500.xml) · 50 patches
 
 <details>
 
-<summary><strong>Grand Theft Auto VI - 01 | Main Profiles - PS5 Base — 4 patches</strong></summary>
+<summary><strong>Grand Theft Auto VI - 01 | Main Profiles - PS5 Base — 6 patches</strong></summary>
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 01 | Performance \| 60 FPS \| 1080p \| TAA2U \| 60 Hz | 6 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1080p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 02 | Performance \| 60 FPS \| 1080p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1080p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 03 | Balanced \| 40 FPS \| 1296p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1296p nominal internal target at 4K output. TAA2U. Stock Base graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
-| 04 | Fidelity \| 40 FPS \| 1440p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1440p nominal internal target at 4K output. TAA2U. Stock Base graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 01 | Ultra Performance \| 60 FPS \| 720p \| TAA2U \| 60 Hz | 6 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 720p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance test; hardware validation pending. |
+| 02 | Ultra Performance \| 60 FPS \| 720p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 720p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance test; hardware validation pending. |
+| 03 | Performance \| 60 FPS \| 1080p \| TAA2U \| 60 Hz | 6 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1080p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 04 | Performance \| 60 FPS \| 1080p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1080p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 05 | Balanced \| 40 FPS \| 1296p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1296p nominal internal target at 4K output. TAA2U. Stock Base graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
+| 06 | Fidelity \| 40 FPS \| 1440p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1440p nominal internal target at 4K output. TAA2U. Stock Base graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
 
 </details>
 
 <details>
 
-<summary><strong>02 | Main Profiles - PS5 Pro — 16 patches</strong></summary>
+<summary><strong>02 | Main Profiles - PS5 Pro — 24 patches</strong></summary>
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 05 | Performance Base \| 60 FPS \| 1080p \| PSSR \| 60 Hz | 28 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 06 | Performance Base \| 60 FPS \| 1080p \| PSSR \| 120 Hz | 30 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 07 | Performance Base \| 60 FPS \| 1080p \| TAA2U \| 60 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 08 | Performance Base \| 60 FPS \| 1080p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 09 | Performance Pro \| 60 FPS \| 1080p \| PSSR \| 60 Hz | 6 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
-| 10 | Performance Pro \| 60 FPS \| 1080p \| PSSR \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
-| 11 | Performance Pro \| 60 FPS \| 1080p \| TAA2U \| 60 Hz | 7 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
-| 12 | Performance Pro \| 60 FPS \| 1080p \| TAA2U \| 120 Hz | 9 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
-| 13 | Balanced Base \| 40 FPS \| 1296p \| PSSR \| 120 Hz | 30 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 14 | Balanced Base \| 40 FPS \| 1296p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 15 | Balanced Pro \| 40 FPS \| 1296p \| PSSR \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
-| 16 | Balanced Pro \| 40 FPS \| 1296p \| TAA2U \| 120 Hz | 9 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
-| 17 | Fidelity Base \| 40 FPS \| 1440p \| PSSR \| 120 Hz | 30 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 18 | Fidelity Base \| 40 FPS \| 1440p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 19 | Fidelity Pro \| 40 FPS \| 1440p \| PSSR \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
-| 20 | Fidelity Pro \| 40 FPS \| 1440p \| TAA2U \| 120 Hz | 9 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
+| 07 | Ultra Performance Base \| 60 FPS \| 720p \| TAA2U \| 60 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance test; hardware validation pending. |
+| 08 | Ultra Performance Base \| 60 FPS \| 720p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance test; hardware validation pending. |
+| 09 | Ultra Performance Base \| 60 FPS \| 720p \| PSSR \| 60 Hz | 28 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance test; hardware validation pending. |
+| 10 | Ultra Performance Base \| 60 FPS \| 720p \| PSSR \| 120 Hz | 30 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance test; hardware validation pending. |
+| 11 | Ultra Performance Pro \| 60 FPS \| 720p \| TAA2U \| 60 Hz | 7 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. Ultra Performance test; hardware validation pending. |
+| 12 | Ultra Performance Pro \| 60 FPS \| 720p \| TAA2U \| 120 Hz | 9 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. Ultra Performance test; hardware validation pending. |
+| 13 | Ultra Performance Pro \| 60 FPS \| 720p \| PSSR \| 60 Hz | 6 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Ultra Performance test; hardware validation pending. |
+| 14 | Ultra Performance Pro \| 60 FPS \| 720p \| PSSR \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Ultra Performance test; hardware validation pending. |
+| 15 | Performance Base \| 60 FPS \| 1080p \| TAA2U \| 60 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 16 | Performance Base \| 60 FPS \| 1080p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 17 | Performance Base \| 60 FPS \| 1080p \| PSSR \| 60 Hz | 28 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 18 | Performance Base \| 60 FPS \| 1080p \| PSSR \| 120 Hz | 30 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 19 | Performance Pro \| 60 FPS \| 1080p \| TAA2U \| 60 Hz | 7 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
+| 20 | Performance Pro \| 60 FPS \| 1080p \| TAA2U \| 120 Hz | 9 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
+| 21 | Performance Pro \| 60 FPS \| 1080p \| PSSR \| 60 Hz | 6 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
+| 22 | Performance Pro \| 60 FPS \| 1080p \| PSSR \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
+| 23 | Balanced Base \| 40 FPS \| 1296p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 24 | Balanced Base \| 40 FPS \| 1296p \| PSSR \| 120 Hz | 30 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 25 | Balanced Pro \| 40 FPS \| 1296p \| TAA2U \| 120 Hz | 9 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
+| 26 | Balanced Pro \| 40 FPS \| 1296p \| PSSR \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
+| 27 | Fidelity Base \| 40 FPS \| 1440p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 28 | Fidelity Base \| 40 FPS \| 1440p \| PSSR \| 120 Hz | 30 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 29 | Fidelity Pro \| 40 FPS \| 1440p \| TAA2U \| 120 Hz | 9 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
+| 30 | Fidelity Pro \| 40 FPS \| 1440p \| PSSR \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
 
 </details>
 
@@ -256,13 +262,13 @@ Full index in XML order. IDs are local to this edition; names, descriptions and 
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 21 | No Motion Blur | 2 | ZiZc3 | Fully disables motion blur. The in-game setting only lowers it, this removes it completely. |
-| 22 | No Vignette | 2 | ZiZc3 | Removes the dark corners when driving fast or aiming. |
-| 23 | No Dark Edges | 5 | OverkillLabs3 | Removes the dark shading at the top, bottom and sides of the screen, for a brighter, clearer picture. Not the vignette, so it works together with No Vignette. Research and patch by OverkillLabs3. |
-| 24 | No depth of field | 1 | ZiZc3 | Turns off the depth of field blur, so the background stays sharp. |
-| 25 | No lens flare | 3 | ZiZc3 | Removes lens flares from the sun and lights. |
-| 26 | Ultrawide 21:9 | 3 | ZiZc3, Kemerd (VIctory) | For 21:9 ultrawide monitors: the game renders 21:9 squeezed into the 16:9 signal, and your monitor stretches it back to the full width. Set the monitor aspect ratio to Full wide / stretch. Use only one Ultrawide patch. |
-| 27 | Ultrawide 32:9 | 3 | ZiZc3, Kemerd (VIctory) | For 32:9 ultrawide monitors: the game renders 32:9 squeezed into the 16:9 signal, and your monitor stretches it back to the full width. Set the monitor aspect ratio to Full wide / stretch. Use only one Ultrawide patch. |
+| 31 | No Motion Blur | 2 | ZiZc3 | Fully disables motion blur. The in-game setting only lowers it, this removes it completely. |
+| 32 | No Vignette | 2 | ZiZc3 | Removes the dark corners when driving fast or aiming. |
+| 33 | No Dark Edges | 5 | OverkillLabs3 | Removes the dark shading at the top, bottom and sides of the screen, for a brighter, clearer picture. Not the vignette, so it works together with No Vignette. Research and patch by OverkillLabs3. |
+| 34 | No depth of field | 1 | ZiZc3 | Turns off the depth of field blur, so the background stays sharp. |
+| 35 | No lens flare | 3 | ZiZc3 | Removes lens flares from the sun and lights. |
+| 36 | Ultrawide 21:9 | 3 | ZiZc3, Kemerd (VIctory) | For 21:9 ultrawide monitors: the game renders 21:9 squeezed into the 16:9 signal, and your monitor stretches it back to the full width. Set the monitor aspect ratio to Full wide / stretch. Use only one Ultrawide patch. |
+| 37 | Ultrawide 32:9 | 3 | ZiZc3, Kemerd (VIctory) | For 32:9 ultrawide monitors: the game renders 32:9 squeezed into the 16:9 signal, and your monitor stretches it back to the full width. Set the monitor aspect ratio to Full wide / stretch. Use only one Ultrawide patch. |
 
 </details>
 
@@ -272,10 +278,10 @@ Full index in XML order. IDs are local to this edition; names, descriptions and 
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 28 | First person | 2 | ZiZc3 | Press R3 + D-pad Right to switch between first and third person. |
-| 29 | No clothing | 5 | ZiZc3 | Hold D-pad Down + press R3: clothes off / back on. Works on Jason, Lucia, Mandy and Vicky. |
-| 30 | Mandy replaces Lucia | 4 | ZiZc3 | Play as Mandy instead of Lucia, with her own face and default outfit. Works with new games and loaded saves. |
-| 31 | Vicky replaces Lucia | 4 | ZiZc3 | Play as Vicky instead of Lucia, with her own face and default outfit. Just a model swap, expect bugs. Use Mandy or Vicky, not both. |
+| 38 | First person | 2 | ZiZc3 | Press R3 + D-pad Right to switch between first and third person. |
+| 39 | No clothing | 5 | ZiZc3 | Hold D-pad Down + press R3: clothes off / back on. Works on Jason, Lucia, Mandy and Vicky. |
+| 40 | Mandy replaces Lucia | 4 | ZiZc3 | Play as Mandy instead of Lucia, with her own face and default outfit. Works with new games and loaded saves. |
+| 41 | Vicky replaces Lucia | 4 | ZiZc3 | Play as Vicky instead of Lucia, with her own face and default outfit. Just a model swap, expect bugs. Use Mandy or Vicky, not both. |
 
 </details>
 
@@ -285,7 +291,7 @@ Full index in XML order. IDs are local to this edition; names, descriptions and 
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 32 | No Weapon Spread | 4 | PhialsBasement | Story mode only. Use a spare save. |
+| 42 | No Weapon Spread | 4 | PhialsBasement | Story mode only. Use a spare save. |
 
 </details>
 
@@ -295,85 +301,91 @@ Full index in XML order. IDs are local to this edition; names, descriptions and 
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 33 | In-game FPS counter (CPU and GPU in ms) | 7 | EizoVoid | Compact Native GTA VI HUD. FPS uses game frame intervals in per sec. CPU uses the game’s CPU-side frame-work timing in FPS-equivalent units in ms. GPU shows the original GPU timing estimate in ms. |
-| 34 | Weather fix | 2 | ZiZc3, TaPiOn-, idarius | Fixes the weather getting stuck in winter (a game bug). The season now follows the story chapter, as Rockstar designed it, so rain, storms and fog come back. |
-| 35 | Weather fix Classic | 7 | ZiZc3 | The first Weather fix (VI-Patch 1.4): rain, storms, fog and all seasons come back, without following the story chapters. Use this or Weather fix, not both. |
-| 36 | Close Game error fix | 1 | EizoVoid | Enable Close Game error fix if GTA VI plays normally but hangs on the PS menu’s Close Game command after loading story progress. |
-| 37 | Skip intro logos | 2 | ZiZc3 | Skips the Rockstar logo movie at startup. |
-| 38 | Keep cheatsactive off when entering cheat codes. lets u AutoSave mission | 2 | EizoVoid | Tests mission saves by suppressing the cheatsactive context itself. The cheat effect and the separate stats calls still run. For a spare story slot. |
-| 39 | Uncensored | 1 | ZiZc3 | For Australia/New Zealand copies: uses the normal uncut version of the game, including the content the AU/NZ version removes. Story mode only. The restored items have no inventory icon. |
-| 40 | Autosave Every 5 Minutes | 2 | exploitizm (relocation by deFIATer) | Experimental. Triggers permitted autosaves every five minutes; retries after 30 seconds. Use a spare story save. |
+| 43 | In-game FPS counter (CPU and GPU in ms) | 7 | EizoVoid | Compact Native GTA VI HUD. FPS uses game frame intervals in per sec. CPU uses the game’s CPU-side frame-work timing in FPS-equivalent units in ms. GPU shows the original GPU timing estimate in ms. |
+| 44 | Weather fix | 2 | ZiZc3, TaPiOn-, idarius | Fixes the weather getting stuck in winter (a game bug). The season now follows the story chapter, as Rockstar designed it, so rain, storms and fog come back. |
+| 45 | Weather fix Classic | 7 | ZiZc3 | The first Weather fix (VI-Patch 1.4): rain, storms, fog and all seasons come back, without following the story chapters. Use this or Weather fix, not both. |
+| 46 | Close Game error fix | 1 | EizoVoid | Enable Close Game error fix if GTA VI plays normally but hangs on the PS menu’s Close Game command after loading story progress. |
+| 47 | Skip intro logos | 2 | ZiZc3 | Skips the Rockstar logo movie at startup. |
+| 48 | Keep cheatsactive off when entering cheat codes. lets u AutoSave mission | 2 | EizoVoid | Tests mission saves by suppressing the cheatsactive context itself. The cheat effect and the separate stats calls still run. For a spare story slot. |
+| 49 | Uncensored | 1 | ZiZc3 | For Australia/New Zealand copies: uses the normal uncut version of the game, including the content the AU/NZ version removes. Story mode only. The restored items have no inventory icon. |
+| 50 | Autosave Every 5 Minutes | 2 | exploitizm (relocation by deFIATer) | Experimental. Triggers permitted autosaves every five minutes; retries after 30 seconds. Use a spare story save. |
 
 </details>
 
 ## Experimental Edition
 
-Full index, all 95 patches, including every Standard patch. IDs follow the Experimental XML order.
+[Development XML](editions/experimental/PPSA38500.xml) · 101 patches
 
 <details>
 
-<summary><strong>Grand Theft Auto VI - 01 | Main Profiles - PS5 Base — 4 patches</strong></summary>
+<summary><strong>Grand Theft Auto VI - 01 | Main Profiles - PS5 Base — 6 patches</strong></summary>
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 01 | Performance \| 60 FPS \| 1080p \| TAA2U \| 60 Hz | 6 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1080p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 02 | Performance \| 60 FPS \| 1080p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1080p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 03 | Balanced \| 40 FPS \| 1296p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1296p nominal internal target at 4K output. TAA2U. Stock Base graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
-| 04 | Fidelity \| 40 FPS \| 1440p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1440p nominal internal target at 4K output. TAA2U. Stock Base graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 01 | Ultra Performance \| 60 FPS \| 720p \| TAA2U \| 60 Hz | 6 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 720p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance test; hardware validation pending. |
+| 02 | Ultra Performance \| 60 FPS \| 720p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 720p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance test; hardware validation pending. |
+| 03 | Performance \| 60 FPS \| 1080p \| TAA2U \| 60 Hz | 6 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1080p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 04 | Performance \| 60 FPS \| 1080p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1080p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 05 | Balanced \| 40 FPS \| 1296p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1296p nominal internal target at 4K output. TAA2U. Stock Base graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
+| 06 | Fidelity \| 40 FPS \| 1440p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 1440p nominal internal target at 4K output. TAA2U. Stock Base graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
 
 </details>
 
 <details>
 
-<summary><strong>02 | Main Profiles - PS5 Pro — 17 patches</strong></summary>
+<summary><strong>02 | Main Profiles - PS5 Pro — 25 patches</strong></summary>
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 05 | Performance Base \| 60 FPS \| 1080p \| PSSR \| 60 Hz | 28 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 06 | Performance Base \| 60 FPS \| 1080p \| PSSR \| 120 Hz | 30 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 07 | Performance Base \| 60 FPS \| 1080p \| TAA2U \| 60 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 08 | Performance Base \| 60 FPS \| 1080p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 09 | Performance Pro \| 60 FPS \| 1080p \| PSSR \| 60 Hz | 6 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
-| 10 | Performance Pro \| 60 FPS \| 1080p \| PSSR \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
-| 11 | Performance Pro \| 60 FPS \| 1080p \| TAA2U \| 60 Hz | 7 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
-| 12 | Performance Pro \| 60 FPS \| 1080p \| TAA2U \| 120 Hz | 9 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
-| 13 | Balanced Base \| 40 FPS \| 1296p \| PSSR \| 120 Hz | 30 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 14 | Balanced Base \| 40 FPS \| 1296p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 15 | Balanced Pro \| 40 FPS \| 1296p \| PSSR \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
-| 16 | Balanced Pro \| 40 FPS \| 1296p \| TAA2U \| 120 Hz | 9 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
-| 17 | Fidelity Base \| 40 FPS \| 1440p \| PSSR \| 120 Hz | 30 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 18 | Fidelity Base \| 40 FPS \| 1440p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 19 | Fidelity Pro \| 40 FPS \| 1440p \| PSSR \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
-| 20 | Fidelity Pro \| 40 FPS \| 1440p \| TAA2U \| 120 Hz | 9 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
-| 21 | Fidelity Pro \| 30 FPS \| 1620p \| PSSR \| 120 Hz | 17 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1620p nominal internal target at 4K output. PSSR. Stock Pro graphics. 30 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. High-risk static heap relocation; may crash. No runtime checks. Sync divisor 4. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Elevated memory risk; back up saves before testing. |
+| 07 | Ultra Performance Base \| 60 FPS \| 720p \| TAA2U \| 60 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance test; hardware validation pending. |
+| 08 | Ultra Performance Base \| 60 FPS \| 720p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance test; hardware validation pending. |
+| 09 | Ultra Performance Base \| 60 FPS \| 720p \| PSSR \| 60 Hz | 28 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance test; hardware validation pending. |
+| 10 | Ultra Performance Base \| 60 FPS \| 720p \| PSSR \| 120 Hz | 30 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance test; hardware validation pending. |
+| 11 | Ultra Performance Pro \| 60 FPS \| 720p \| TAA2U \| 60 Hz | 7 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. Ultra Performance test; hardware validation pending. |
+| 12 | Ultra Performance Pro \| 60 FPS \| 720p \| TAA2U \| 120 Hz | 9 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. Ultra Performance test; hardware validation pending. |
+| 13 | Ultra Performance Pro \| 60 FPS \| 720p \| PSSR \| 60 Hz | 6 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Ultra Performance test; hardware validation pending. |
+| 14 | Ultra Performance Pro \| 60 FPS \| 720p \| PSSR \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Ultra Performance test; hardware validation pending. |
+| 15 | Performance Base \| 60 FPS \| 1080p \| TAA2U \| 60 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 16 | Performance Base \| 60 FPS \| 1080p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 17 | Performance Base \| 60 FPS \| 1080p \| PSSR \| 60 Hz | 28 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 18 | Performance Base \| 60 FPS \| 1080p \| PSSR \| 120 Hz | 30 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 19 | Performance Pro \| 60 FPS \| 1080p \| TAA2U \| 60 Hz | 7 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
+| 20 | Performance Pro \| 60 FPS \| 1080p \| TAA2U \| 120 Hz | 9 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
+| 21 | Performance Pro \| 60 FPS \| 1080p \| PSSR \| 60 Hz | 6 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
+| 22 | Performance Pro \| 60 FPS \| 1080p \| PSSR \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1080p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
+| 23 | Balanced Base \| 40 FPS \| 1296p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 24 | Balanced Base \| 40 FPS \| 1296p \| PSSR \| 120 Hz | 30 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 25 | Balanced Pro \| 40 FPS \| 1296p \| TAA2U \| 120 Hz | 9 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
+| 26 | Balanced Pro \| 40 FPS \| 1296p \| PSSR \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1296p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
+| 27 | Fidelity Base \| 40 FPS \| 1440p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 28 | Fidelity Base \| 40 FPS \| 1440p \| PSSR \| 120 Hz | 30 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 29 | Fidelity Pro \| 40 FPS \| 1440p \| TAA2U \| 120 Hz | 9 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. |
+| 30 | Fidelity Pro \| 40 FPS \| 1440p \| PSSR \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1440p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 40 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 3. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. |
+| 31 | Fidelity Pro \| 30 FPS \| 1620p \| PSSR \| 120 Hz | 17 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1620p nominal internal target at 4K output. PSSR. Stock Pro graphics. 30 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. High-risk static heap relocation; may crash. No runtime checks. Sync divisor 4. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Elevated memory risk; back up saves before testing. |
 
 </details>
 
 <details>
 
-<summary><strong>03 | Experimental Profiles - PS5 Base — 4 patches</strong></summary>
+<summary><strong>03 | Experimental Profiles - PS5 Base — 2 patches</strong></summary>
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 22 | Performance \| 60 FPS \| 900p \| TAA2U \| 60 Hz | 6 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 900p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 23 | Performance \| 60 FPS \| 900p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 900p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 24 | Performance \| 60 FPS \| 720p \| TAA2U \| 60 Hz | 6 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 720p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 25 | Performance \| 60 FPS \| 720p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 720p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 32 | Performance \| 60 FPS \| 900p \| TAA2U \| 60 Hz | 6 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 900p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 33 | Performance \| 60 FPS \| 900p \| TAA2U \| 120 Hz | 8 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Base only. 900p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
 
 </details>
 
 <details>
 
-<summary><strong>04 | Experimental Profiles - PS5 Pro — 6 patches</strong></summary>
+<summary><strong>04 | Experimental Profiles - PS5 Pro — 4 patches</strong></summary>
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 26 | Ultra Fidelity \| Stock FPS \| 1620p \| PSSR \| 60/120 Hz | 15 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1620p nominal internal target at 4K output. PSSR. Stock Pro graphics. Stock FPS control; may exceed 30 FPS. 60 or 120 Hz output; stock timing. High-risk static heap relocation; may crash. No runtime checks. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 27 | Ultra Fidelity \| 30 FPS \| 1728p \| PSSR \| 120 Hz | 17 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1728p nominal internal target at 4K output. PSSR. Stock Pro graphics. 30 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. High-risk static heap relocation; may crash. No runtime checks. Sync divisor 4. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 28 | Ultra Fidelity \| 30 FPS \| 1800p \| PSSR \| 120 Hz | 17 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1800p nominal internal target at 4K output. PSSR. Stock Pro graphics. 30 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. High-risk static heap relocation; may crash. No runtime checks. Sync divisor 4. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 29 | Performance Base \| 60 FPS \| 900p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 900p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 30 | Performance Base \| 60 FPS \| 720p \| TAA2U \| 60 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Disable forced 120 Hz. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 31 | Performance Base \| 60 FPS \| 720p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 34 | Ultra Fidelity \| Stock FPS \| 1620p \| PSSR \| 60/120 Hz | 15 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1620p nominal internal target at 4K output. PSSR. Stock Pro graphics. Stock FPS control; may exceed 30 FPS. 60 or 120 Hz output; stock timing. High-risk static heap relocation; may crash. No runtime checks. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 35 | Ultra Fidelity \| 30 FPS \| 1728p \| PSSR \| 120 Hz | 17 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1728p nominal internal target at 4K output. PSSR. Stock Pro graphics. 30 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. High-risk static heap relocation; may crash. No runtime checks. Sync divisor 4. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 36 | Ultra Fidelity \| 30 FPS \| 1800p \| PSSR \| 120 Hz | 17 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 1800p nominal internal target at 4K output. PSSR. Stock Pro graphics. 30 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. High-risk static heap relocation; may crash. No runtime checks. Sync divisor 4. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 37 | Performance Base \| 60 FPS \| 900p \| TAA2U \| 120 Hz | 52 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental test build. PS5 Pro only. 900p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
 
 </details>
 
@@ -383,13 +395,13 @@ Full index, all 95 patches, including every Standard patch. IDs follow the Exper
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 32 | Benchmark \| Unlocked \| 1440p \| TAA2U \| 120 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental benchmark. PS5 Pro only. 1440p nominal internal target at 4K output. Base graphics on Pro, TAA2U. Up to 120 FPS target, not guaranteed. Force 120 Hz and verify active output. No explicit sync divisor. Use one complete profile only; cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 33 | Benchmark \| Unlocked \| 1296p \| TAA2U \| 120 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental benchmark. PS5 Pro only. 1296p nominal internal target at 4K output. Base graphics on Pro, TAA2U. Up to 120 FPS target, not guaranteed. Force 120 Hz and verify active output. No explicit sync divisor. Use one complete profile only; cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 34 | Benchmark \| Unlocked \| 1080p \| TAA2U \| 120 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental benchmark. PS5 Pro only. 1080p nominal internal target at 4K output. Base graphics on Pro, TAA2U. Up to 120 FPS target, not guaranteed. Force 120 Hz and verify active output. No explicit sync divisor. Use one complete profile only; cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 35 | Benchmark \| Unlocked \| 900p \| TAA2U \| 120 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental benchmark. PS5 Pro only. 900p nominal internal target at 4K output. Base graphics on Pro, TAA2U. Up to 120 FPS target, not guaranteed. Force 120 Hz and verify active output. No explicit sync divisor. Use one complete profile only; cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 36 | Benchmark \| Unlocked \| 720p \| TAA2U \| 120 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental benchmark. PS5 Pro only. 720p nominal internal target at 4K output. Base graphics on Pro, TAA2U. Up to 120 FPS target, not guaranteed. Force 120 Hz and verify active output. No explicit sync divisor. Use one complete profile only; cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 37 | Benchmark \| Unlocked \| 540p \| TAA2U \| 120 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental benchmark. PS5 Pro only. 540p nominal internal target at 4K output. Base graphics on Pro, TAA2U. Up to 120 FPS target, not guaranteed. Force 120 Hz and verify active output. No explicit sync divisor. Use one complete profile only; cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
-| 38 | Benchmark \| Unlocked \| 360p \| TAA2U \| 120 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental benchmark. PS5 Pro only. 360p nominal internal target at 4K output. Base graphics on Pro, TAA2U. Up to 120 FPS target, not guaranteed. Force 120 Hz and verify active output. No explicit sync divisor. Use one complete profile only; cold launch. Do not stack FPS, resolution, preset or upscaler patches. Below the HSgod documented 25% scale range; diagnostic only. |
+| 38 | Benchmark \| Unlocked \| 1440p \| TAA2U \| 120 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental benchmark. PS5 Pro only. 1440p nominal internal target at 4K output. Base graphics on Pro, TAA2U. Up to 120 FPS target, not guaranteed. Force 120 Hz and verify active output. No explicit sync divisor. Use one complete profile only; cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 39 | Benchmark \| Unlocked \| 1296p \| TAA2U \| 120 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental benchmark. PS5 Pro only. 1296p nominal internal target at 4K output. Base graphics on Pro, TAA2U. Up to 120 FPS target, not guaranteed. Force 120 Hz and verify active output. No explicit sync divisor. Use one complete profile only; cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 40 | Benchmark \| Unlocked \| 1080p \| TAA2U \| 120 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental benchmark. PS5 Pro only. 1080p nominal internal target at 4K output. Base graphics on Pro, TAA2U. Up to 120 FPS target, not guaranteed. Force 120 Hz and verify active output. No explicit sync divisor. Use one complete profile only; cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 41 | Benchmark \| Unlocked \| 900p \| TAA2U \| 120 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental benchmark. PS5 Pro only. 900p nominal internal target at 4K output. Base graphics on Pro, TAA2U. Up to 120 FPS target, not guaranteed. Force 120 Hz and verify active output. No explicit sync divisor. Use one complete profile only; cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 42 | Benchmark \| Unlocked \| 720p \| TAA2U \| 120 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental benchmark. PS5 Pro only. 720p nominal internal target at 4K output. Base graphics on Pro, TAA2U. Up to 120 FPS target, not guaranteed. Force 120 Hz and verify active output. No explicit sync divisor. Use one complete profile only; cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 43 | Benchmark \| Unlocked \| 540p \| TAA2U \| 120 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental benchmark. PS5 Pro only. 540p nominal internal target at 4K output. Base graphics on Pro, TAA2U. Up to 120 FPS target, not guaranteed. Force 120 Hz and verify active output. No explicit sync divisor. Use one complete profile only; cold launch. Do not stack FPS, resolution, preset or upscaler patches. |
+| 44 | Benchmark \| Unlocked \| 360p \| TAA2U \| 120 Hz | 50 | ViralDoom (Criminal, Raul, ZiZc3, HSgod) | Experimental benchmark. PS5 Pro only. 360p nominal internal target at 4K output. Base graphics on Pro, TAA2U. Up to 120 FPS target, not guaranteed. Force 120 Hz and verify active output. No explicit sync divisor. Use one complete profile only; cold launch. Do not stack FPS, resolution, preset or upscaler patches. Below the HSgod documented 25% scale range; diagnostic only. |
 
 </details>
 
@@ -399,11 +411,11 @@ Full index, all 95 patches, including every Standard patch. IDs follow the Exper
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 39 | Unlock FPS \| 120 Hz | 5 | ViralDoom | Unlocks the frame rate up to a 120 FPS target. Requires a 120 Hz TV or monitor to display more than 60 FPS. Based on ZiZc3, Criminal and HSgod. Use only one FPS patch. |
-| 40 | 60 FPS Target \| 60 Hz | 5 | ZiZc3, Criminal, HSgod | Targets 60 FPS. Frame rate may fluctuate. A 120 Hz TV is not required. Use only one FPS patch. |
-| 41 | 60 FPS Locked \| 120 Hz | 7 | ViralDoom | Experimental 60 FPS lock. Requires a 120 Hz TV or monitor and forced 120 Hz in PS Patch System. Based on ZiZc3, Criminal and HSgod. Use only one FPS patch. |
-| 42 | 40 FPS Locked \| 120 Hz | 7 | ZiZc3, Criminal, HSgod | Locks the frame rate to 40 FPS. Requires a 120 Hz TV or monitor and forced 120 Hz in PS Patch System. Use only one FPS patch. |
-| 43 | 30 FPS Locked \| 120 Hz | 2 | ZiZc3, Criminal, HSgod | Experimental. Stock FPS control; sync divisor 4 at active 120 Hz. Do not combine with complete profiles or other FPS patches. Cold launch. |
+| 45 | Unlock FPS \| 120 Hz | 5 | ViralDoom | Unlocks the frame rate up to a 120 FPS target. Requires a 120 Hz TV or monitor to display more than 60 FPS. Based on ZiZc3, Criminal and HSgod. Use only one FPS patch. |
+| 46 | 60 FPS Target \| 60 Hz | 5 | ZiZc3, Criminal, HSgod | Targets 60 FPS. Frame rate may fluctuate. A 120 Hz TV is not required. Use only one FPS patch. |
+| 47 | 60 FPS Locked \| 120 Hz | 7 | ViralDoom | Experimental 60 FPS lock. Requires a 120 Hz TV or monitor and forced 120 Hz in PS Patch System. Based on ZiZc3, Criminal and HSgod. Use only one FPS patch. |
+| 48 | 40 FPS Locked \| 120 Hz | 7 | ZiZc3, Criminal, HSgod | Locks the frame rate to 40 FPS. Requires a 120 Hz TV or monitor and forced 120 Hz in PS Patch System. Use only one FPS patch. |
+| 49 | 30 FPS Locked \| 120 Hz | 2 | ZiZc3, Criminal, HSgod | Experimental. Stock FPS control; sync divisor 4 at active 120 Hz. Do not combine with complete profiles or other FPS patches. Cold launch. |
 
 </details>
 
@@ -413,14 +425,14 @@ Full index, all 95 patches, including every Standard patch. IDs follow the Exper
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 44 | 1440p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 1440p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. |
-| 45 | 1296p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 1296p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. |
-| 46 | 1080p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 1080p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. |
-| 47 | 956p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 956p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. |
-| 48 | 900p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 900p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. |
-| 49 | 720p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 720p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. |
-| 50 | 540p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 540p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. |
-| 51 | 360p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 360p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. Below documented HSgod scale range; diagnostic only. |
+| 50 | 1440p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 1440p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. |
+| 51 | 1296p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 1296p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. |
+| 52 | 1080p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 1080p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. |
+| 53 | 956p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 956p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. |
+| 54 | 900p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 900p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. |
+| 55 | 720p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 720p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. |
+| 56 | 540p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 540p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. |
+| 57 | 360p (Universal TAA2U/PSSR) | 2 | ViralDoom (HSgod, Criminal, ZiZc3) | Experimental. Nominal 360p internal target at 4K output. Patches both scaler paths; does not select the active upscaler. Use only one resolution patch; do not stack with complete profiles or output resolution patches. Below documented HSgod scale range; diagnostic only. |
 
 </details>
 
@@ -430,14 +442,14 @@ Full index, all 95 patches, including every Standard patch. IDs follow the Exper
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 52 | PS5 preset on PS5 Pro with PSSR | 22 | Criminal and Raul (PSSR variant) | Improves FPS for PS5 PRO users, but less so than the TAA patch. Enable only ONE preset patch |
-| 53 | PS5 Preset on PS5 Pro with TAA | 44 | Criminal | Improves FPS for PS5 PRO users. Enable only ONE preset patch |
-| 54 | HSgod v1.15 \| PS5 Pro \| 40 FPS \| 120 Hz display | 14 | HSgod (graphics); local XML conversion | Choose one HSgod preset. 40 FPS target; 60% internal scale; 120 Hz; stock output. Requires an active 120 Hz output signal. Legacy v1.15 XML preset includes FPS and/or resolution settings. Do not stack with complete profiles, FPS, resolution or output patches. Not updated to v1.20. |
-| 55 | HSgod v1.15 \| PS5 Pro \| 60 FPS \| Balanced | 8 | HSgod (graphics); local XML conversion | Choose one HSgod preset. 60 FPS target; 55% internal scale; 60 Hz; stock output. Legacy v1.15 XML preset includes FPS and/or resolution settings. Do not stack with complete profiles, FPS, resolution or output patches. Not updated to v1.20. |
-| 56 | HSgod v1.15 \| PS5 Pro \| 60 FPS \| Performance, half-res RT | 9 | HSgod (graphics); local XML conversion | Choose one HSgod preset. 60 FPS target; 50% internal scale; 60 Hz; stock output. Experimental half-resolution reflections for PS5 Pro. Legacy v1.15 XML preset includes FPS and/or resolution settings. Do not stack with complete profiles, FPS, resolution or output patches. Not updated to v1.20. |
-| 57 | HSgod v1.15 \| PS5 \| 60 FPS \| 1440p monitor | 9 | HSgod (graphics); local XML conversion | Choose one HSgod preset. 60 FPS target; stock internal scale; 60 Hz; 1440p output. Legacy v1.15 XML preset includes FPS and/or resolution settings. Do not stack with complete profiles, FPS, resolution or output patches. Not updated to v1.20. |
-| 58 | HSgod v1.15 \| PS5 \| 40 FPS \| 120 Hz display | 14 | HSgod (graphics); local XML conversion | Choose one HSgod preset. 40 FPS target; 55% internal scale; 120 Hz; stock output. Requires an active 120 Hz output signal. Legacy v1.15 XML preset includes FPS and/or resolution settings. Do not stack with complete profiles, FPS, resolution or output patches. Not updated to v1.20. |
-| 59 | HSgod v1.15 \| PS5 \| 60 FPS \| Balanced | 8 | HSgod (graphics); local XML conversion | Choose one HSgod preset. 60 FPS target; 50% internal scale; 60 Hz; stock output. Legacy v1.15 XML preset includes FPS and/or resolution settings. Do not stack with complete profiles, FPS, resolution or output patches. Not updated to v1.20. |
+| 58 | PS5 preset on PS5 Pro with PSSR | 22 | Criminal and Raul (PSSR variant) | Improves FPS for PS5 PRO users, but less so than the TAA patch. Enable only ONE preset patch |
+| 59 | PS5 Preset on PS5 Pro with TAA | 44 | Criminal | Improves FPS for PS5 PRO users. Enable only ONE preset patch |
+| 60 | HSgod v1.15 \| PS5 Pro \| 40 FPS \| 120 Hz display | 14 | HSgod (graphics); local XML conversion | Choose one HSgod preset. 40 FPS target; 60% internal scale; 120 Hz; stock output. Requires an active 120 Hz output signal. Legacy v1.15 XML preset includes FPS and/or resolution settings. Do not stack with complete profiles, FPS, resolution or output patches. Not updated to v1.20. |
+| 61 | HSgod v1.15 \| PS5 Pro \| 60 FPS \| Balanced | 8 | HSgod (graphics); local XML conversion | Choose one HSgod preset. 60 FPS target; 55% internal scale; 60 Hz; stock output. Legacy v1.15 XML preset includes FPS and/or resolution settings. Do not stack with complete profiles, FPS, resolution or output patches. Not updated to v1.20. |
+| 62 | HSgod v1.15 \| PS5 Pro \| 60 FPS \| Performance, half-res RT | 9 | HSgod (graphics); local XML conversion | Choose one HSgod preset. 60 FPS target; 50% internal scale; 60 Hz; stock output. Experimental half-resolution reflections for PS5 Pro. Legacy v1.15 XML preset includes FPS and/or resolution settings. Do not stack with complete profiles, FPS, resolution or output patches. Not updated to v1.20. |
+| 63 | HSgod v1.15 \| PS5 \| 60 FPS \| 1440p monitor | 9 | HSgod (graphics); local XML conversion | Choose one HSgod preset. 60 FPS target; stock internal scale; 60 Hz; 1440p output. Legacy v1.15 XML preset includes FPS and/or resolution settings. Do not stack with complete profiles, FPS, resolution or output patches. Not updated to v1.20. |
+| 64 | HSgod v1.15 \| PS5 \| 40 FPS \| 120 Hz display | 14 | HSgod (graphics); local XML conversion | Choose one HSgod preset. 40 FPS target; 55% internal scale; 120 Hz; stock output. Requires an active 120 Hz output signal. Legacy v1.15 XML preset includes FPS and/or resolution settings. Do not stack with complete profiles, FPS, resolution or output patches. Not updated to v1.20. |
+| 65 | HSgod v1.15 \| PS5 \| 60 FPS \| Balanced | 8 | HSgod (graphics); local XML conversion | Choose one HSgod preset. 60 FPS target; 50% internal scale; 60 Hz; stock output. Legacy v1.15 XML preset includes FPS and/or resolution settings. Do not stack with complete profiles, FPS, resolution or output patches. Not updated to v1.20. |
 
 </details>
 
@@ -447,18 +459,18 @@ Full index, all 95 patches, including every Standard patch. IDs follow the Exper
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 60 | Low Directional Shadows | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Forces shadow map tier 1 (1280). |
-| 61 | Low Soft Shadows | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Forces fast soft shadow filter. |
-| 62 | Disable RT Shadows | 2 | HSgod (XML adaptation by ViralDoom) | Experimental. Disables RT dynamic and LOD light shadows. |
-| 63 | Low Environment Reflections | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Reduces environment reflection map to 128. |
-| 64 | Low Volumetrics | 2 | HSgod (XML adaptation by ViralDoom) | Experimental. Forces low raymarch and lighting tiers. |
-| 65 | Low BVH Quality | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Forces BVH tier 0. |
-| 66 | Half Resolution RT Reflections | 4 | HSgod (XML adaptation by ViralDoom) | Experimental. Forces all four GI tier readers to zero. PS5 Pro only. |
-| 67 | LOD Scale 100% | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Fixed draw distance multiplier. Choose one LOD patch. |
-| 68 | LOD Scale 75% | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Fixed draw distance multiplier. Choose one LOD patch. |
-| 69 | LOD Scale 50% | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Fixed draw distance multiplier. Choose one LOD patch. |
-| 70 | Low Screen-Space Shadow Samples | 4 | emporeoo | Experimental. Forces minimum screen-space shadow samples. Pattern-based patch; compatibility and unique match must be verified on the target executable. |
-| 71 | Low Local Shadows | 2 | emporeoo | Experimental. Forces lowest local-shadow tier. Pattern-based patch; compatibility and unique match must be verified on the target executable. |
+| 66 | Low Directional Shadows | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Forces shadow map tier 1 (1280). |
+| 67 | Low Soft Shadows | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Forces fast soft shadow filter. |
+| 68 | Disable RT Shadows | 2 | HSgod (XML adaptation by ViralDoom) | Experimental. Disables RT dynamic and LOD light shadows. |
+| 69 | Low Environment Reflections | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Reduces environment reflection map to 128. |
+| 70 | Low Volumetrics | 2 | HSgod (XML adaptation by ViralDoom) | Experimental. Forces low raymarch and lighting tiers. |
+| 71 | Low BVH Quality | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Forces BVH tier 0. |
+| 72 | Half Resolution RT Reflections | 4 | HSgod (XML adaptation by ViralDoom) | Experimental. Forces all four GI tier readers to zero. PS5 Pro only. |
+| 73 | LOD Scale 100% | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Fixed draw distance multiplier. Choose one LOD patch. |
+| 74 | LOD Scale 75% | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Fixed draw distance multiplier. Choose one LOD patch. |
+| 75 | LOD Scale 50% | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Fixed draw distance multiplier. Choose one LOD patch. |
+| 76 | Low Screen-Space Shadow Samples | 4 | emporeoo | Experimental. Forces minimum screen-space shadow samples. Pattern-based patch; compatibility and unique match must be verified on the target executable. |
+| 77 | Low Local Shadows | 2 | emporeoo | Experimental. Forces lowest local-shadow tier. Pattern-based patch; compatibility and unique match must be verified on the target executable. |
 
 </details>
 
@@ -468,9 +480,9 @@ Full index, all 95 patches, including every Standard patch. IDs follow the Exper
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 72 | Force TAA2U on PS5 Pro | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Switches upscaler without selecting a full graphics preset. |
-| 73 | 1440p Output | 3 | HSgod (XML adaptation by ViralDoom) | Experimental. Changes output buffer, not internal resolution. Do not combine with profiles during tests. |
-| 74 | 1080p Output | 3 | HSgod (XML adaptation by ViralDoom) | Experimental. Changes output buffer, not internal resolution. Do not combine with profiles during tests. |
+| 78 | Force TAA2U on PS5 Pro | 1 | HSgod (XML adaptation by ViralDoom) | Experimental. Switches upscaler without selecting a full graphics preset. |
+| 79 | 1440p Output | 3 | HSgod (XML adaptation by ViralDoom) | Experimental. Changes output buffer, not internal resolution. Do not combine with profiles during tests. |
+| 80 | 1080p Output | 3 | HSgod (XML adaptation by ViralDoom) | Experimental. Changes output buffer, not internal resolution. Do not combine with profiles during tests. |
 
 </details>
 
@@ -480,13 +492,13 @@ Full index, all 95 patches, including every Standard patch. IDs follow the Exper
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 75 | No Motion Blur | 2 | ZiZc3 | Fully disables motion blur. The in-game setting only lowers it, this removes it completely. |
-| 76 | No Vignette | 2 | ZiZc3 | Removes the dark corners when driving fast or aiming. |
-| 77 | No Dark Edges | 5 | OverkillLabs3 | Removes the dark shading at the top, bottom and sides of the screen, for a brighter, clearer picture. Not the vignette, so it works together with No Vignette. Research and patch by OverkillLabs3. |
-| 78 | No depth of field | 1 | ZiZc3 | Turns off the depth of field blur, so the background stays sharp. |
-| 79 | No lens flare | 3 | ZiZc3 | Removes lens flares from the sun and lights. |
-| 80 | Ultrawide 21:9 | 3 | ZiZc3, Kemerd (VIctory) | For 21:9 ultrawide monitors: the game renders 21:9 squeezed into the 16:9 signal, and your monitor stretches it back to the full width. Set the monitor aspect ratio to Full wide / stretch. Use only one Ultrawide patch. |
-| 81 | Ultrawide 32:9 | 3 | ZiZc3, Kemerd (VIctory) | For 32:9 ultrawide monitors: the game renders 32:9 squeezed into the 16:9 signal, and your monitor stretches it back to the full width. Set the monitor aspect ratio to Full wide / stretch. Use only one Ultrawide patch. |
+| 81 | No Motion Blur | 2 | ZiZc3 | Fully disables motion blur. The in-game setting only lowers it, this removes it completely. |
+| 82 | No Vignette | 2 | ZiZc3 | Removes the dark corners when driving fast or aiming. |
+| 83 | No Dark Edges | 5 | OverkillLabs3 | Removes the dark shading at the top, bottom and sides of the screen, for a brighter, clearer picture. Not the vignette, so it works together with No Vignette. Research and patch by OverkillLabs3. |
+| 84 | No depth of field | 1 | ZiZc3 | Turns off the depth of field blur, so the background stays sharp. |
+| 85 | No lens flare | 3 | ZiZc3 | Removes lens flares from the sun and lights. |
+| 86 | Ultrawide 21:9 | 3 | ZiZc3, Kemerd (VIctory) | For 21:9 ultrawide monitors: the game renders 21:9 squeezed into the 16:9 signal, and your monitor stretches it back to the full width. Set the monitor aspect ratio to Full wide / stretch. Use only one Ultrawide patch. |
+| 87 | Ultrawide 32:9 | 3 | ZiZc3, Kemerd (VIctory) | For 32:9 ultrawide monitors: the game renders 32:9 squeezed into the 16:9 signal, and your monitor stretches it back to the full width. Set the monitor aspect ratio to Full wide / stretch. Use only one Ultrawide patch. |
 
 </details>
 
@@ -496,10 +508,10 @@ Full index, all 95 patches, including every Standard patch. IDs follow the Exper
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 82 | First person | 2 | ZiZc3 | Press R3 + D-pad Right to switch between first and third person. |
-| 83 | No clothing | 5 | ZiZc3 | Hold D-pad Down + press R3: clothes off / back on. Works on Jason, Lucia, Mandy and Vicky. |
-| 84 | Mandy replaces Lucia | 4 | ZiZc3 | Play as Mandy instead of Lucia, with her own face and default outfit. Works with new games and loaded saves. |
-| 85 | Vicky replaces Lucia | 4 | ZiZc3 | Play as Vicky instead of Lucia, with her own face and default outfit. Just a model swap, expect bugs. Use Mandy or Vicky, not both. |
+| 88 | First person | 2 | ZiZc3 | Press R3 + D-pad Right to switch between first and third person. |
+| 89 | No clothing | 5 | ZiZc3 | Hold D-pad Down + press R3: clothes off / back on. Works on Jason, Lucia, Mandy and Vicky. |
+| 90 | Mandy replaces Lucia | 4 | ZiZc3 | Play as Mandy instead of Lucia, with her own face and default outfit. Works with new games and loaded saves. |
+| 91 | Vicky replaces Lucia | 4 | ZiZc3 | Play as Vicky instead of Lucia, with her own face and default outfit. Just a model swap, expect bugs. Use Mandy or Vicky, not both. |
 
 </details>
 
@@ -509,7 +521,7 @@ Full index, all 95 patches, including every Standard patch. IDs follow the Exper
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 86 | Reduced Moving Traffic (75% Multiplier) | 1 | emporeoo | Experimental. Reduces moving traffic; parked cars unchanged. Pattern-based patch; compatibility and unique match must be verified on the target executable. |
+| 92 | Reduced Moving Traffic (75% Multiplier) | 1 | emporeoo | Experimental. Reduces moving traffic; parked cars unchanged. Pattern-based patch; compatibility and unique match must be verified on the target executable. |
 
 </details>
 
@@ -519,7 +531,7 @@ Full index, all 95 patches, including every Standard patch. IDs follow the Exper
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 87 | No Weapon Spread | 4 | PhialsBasement | Story mode only. Use a spare save. |
+| 93 | No Weapon Spread | 4 | PhialsBasement | Story mode only. Use a spare save. |
 
 </details>
 
@@ -529,14 +541,14 @@ Full index, all 95 patches, including every Standard patch. IDs follow the Exper
 
 | ID | Patch | Writes | Author | Description / limitations |
 |---:|---|---:|---|---|
-| 88 | In-game FPS counter (CPU and GPU in ms) | 7 | EizoVoid | Compact Native GTA VI HUD. FPS uses game frame intervals in per sec. CPU uses the game’s CPU-side frame-work timing in FPS-equivalent units in ms. GPU shows the original GPU timing estimate in ms. |
-| 89 | Weather fix | 2 | ZiZc3, TaPiOn-, idarius | Fixes the weather getting stuck in winter (a game bug). The season now follows the story chapter, as Rockstar designed it, so rain, storms and fog come back. |
-| 90 | Weather fix Classic | 7 | ZiZc3 | The first Weather fix (VI-Patch 1.4): rain, storms, fog and all seasons come back, without following the story chapters. Use this or Weather fix, not both. |
-| 91 | Close Game error fix | 1 | EizoVoid | Enable Close Game error fix if GTA VI plays normally but hangs on the PS menu’s Close Game command after loading story progress. |
-| 92 | Skip intro logos | 2 | ZiZc3 | Skips the Rockstar logo movie at startup. |
-| 93 | Keep cheatsactive off when entering cheat codes. lets u AutoSave mission | 2 | EizoVoid | Tests mission saves by suppressing the cheatsactive context itself. The cheat effect and the separate stats calls still run. For a spare story slot. |
-| 94 | Uncensored | 1 | ZiZc3 | For Australia/New Zealand copies: uses the normal uncut version of the game, including the content the AU/NZ version removes. Story mode only. The restored items have no inventory icon. |
-| 95 | Autosave Every 5 Minutes | 2 | exploitizm (relocation by deFIATer) | Experimental. Triggers permitted autosaves every five minutes; retries after 30 seconds. Use a spare story save. |
+| 94 | In-game FPS counter (CPU and GPU in ms) | 7 | EizoVoid | Compact Native GTA VI HUD. FPS uses game frame intervals in per sec. CPU uses the game’s CPU-side frame-work timing in FPS-equivalent units in ms. GPU shows the original GPU timing estimate in ms. |
+| 95 | Weather fix | 2 | ZiZc3, TaPiOn-, idarius | Fixes the weather getting stuck in winter (a game bug). The season now follows the story chapter, as Rockstar designed it, so rain, storms and fog come back. |
+| 96 | Weather fix Classic | 7 | ZiZc3 | The first Weather fix (VI-Patch 1.4): rain, storms, fog and all seasons come back, without following the story chapters. Use this or Weather fix, not both. |
+| 97 | Close Game error fix | 1 | EizoVoid | Enable Close Game error fix if GTA VI plays normally but hangs on the PS menu’s Close Game command after loading story progress. |
+| 98 | Skip intro logos | 2 | ZiZc3 | Skips the Rockstar logo movie at startup. |
+| 99 | Keep cheatsactive off when entering cheat codes. lets u AutoSave mission | 2 | EizoVoid | Tests mission saves by suppressing the cheatsactive context itself. The cheat effect and the separate stats calls still run. For a spare story slot. |
+| 100 | Uncensored | 1 | ZiZc3 | For Australia/New Zealand copies: uses the normal uncut version of the game, including the content the AU/NZ version removes. Story mode only. The restored items have no inventory icon. |
+| 101 | Autosave Every 5 Minutes | 2 | exploitizm (relocation by deFIATer) | Experimental. Triggers permitted autosaves every five minutes; retries after 30 seconds. Use a spare story save. |
 
 </details>
 

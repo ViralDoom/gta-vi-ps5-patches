@@ -2,10 +2,14 @@
 
 Maintained by ViralDoom.
 
-## Unreleased — Ultra Performance testing
+## v0.5 — Development / hardware validation pending
 
-- Project identity changed to GTA VI Performance Profiles; historical version tags are retained.
-- Separate 720p / 60 FPS PS5 Pro Base Graphics test profiles, with PSSR or TAA2U and 60/120 Hz options. Hardware validation pending; not part of released XML editions.
+- Added ten Ultra Performance 720p / 60 FPS target profiles for PS5 and PS5 Pro.
+- Standard: 50 patches, 30 complete profiles, 684 writes.
+- Experimental: 101 patches, 44 complete profiles, 1365 writes; relocated four equivalent 720p profiles instead of duplicating them.
+- Main profile order: family, Base before Pro, TAA2U before PSSR, 60 Hz before 120 Hz.
+- Bilingual four-family diagrams and resolution tables; retained all other v0.4 patches.
+- Target game remains 01.002.001. Upstream changes under review; no new third-party writes incorporated.
 
 ## v0.4 — Standard & Experimental
 
