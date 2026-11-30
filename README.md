@@ -1,5 +1,7 @@
 # GTA VI Performance Profiles — v0.4
 
+**English** | [Español](README.es.md)
+
 **Performance. Balanced. Fidelity. Choose your graphics mode.**
 
 Curated, expanded and maintained by **ViralDoom**, powered by community-developed patches.
@@ -15,7 +17,7 @@ A community-built XML collection for compatible homebrew-enabled PS5 and PS5 Pro
 | 60 / 120 Hz | 120 Hz | 120 Hz |
 | Prioritize fluidity | Balance clarity and speed | Prioritize detail at 40 FPS |
 
-> **Development build:** FPS and resolution are targets, not verified guarantees. Standard is a curated edition, not a certification of stability. The new Pro Graphics profiles, universal resolution patches and high-resolution memory changes still require hardware validation. The collection is intended for offline story-mode testing; back up saves.
+> **Compatibility and testing:** FPS and resolution are targets, not verified guarantees. Standard is a curated edition, not a certification of stability. The new Pro Graphics profiles, universal resolution patches and high-resolution memory changes still require hardware validation. The collection is intended for offline story-mode testing; back up saves.
 
 ## Development: Ultra Performance (720p)
 
@@ -23,9 +25,16 @@ A separate PS5 Pro test build compares 720p / 60 FPS with Base Graphics using PS
 
 [Historical v0.3 documentation](docs/versions/v0.3.md) · [v0.4 release](https://github.com/ViralDoom/gta-vi-ps5-patches/releases/tag/v0.4)
 
+## Downloads
+
+[Standard ZIP and Experimental ZIP — v0.4 release](https://github.com/ViralDoom/gta-vi-ps5-patches/releases/tag/v0.4)
+
+The root `PPSA38500.xml` is historical v0.3; use the v0.4 edition links below instead.
+
 ## Contents
 
 - [Choose your edition](#choose-your-edition)
+- [Patch categories](#patch-categories)
 - [Choose a profile](#choose-a-profile)
 - [Graphics presets and upscaling](#graphics-presets-and-upscaling)
 - [Standard resolution comparison](#standard-resolution-comparison)
@@ -52,6 +61,29 @@ Standard includes the core performance modes, visual enhancements, gameplay opti
 
 - [Standard XML](editions/standard/PPSA38500.xml)
 - [Experimental XML](editions/experimental/PPSA38500.xml)
+
+## Patch categories
+
+| Category | Standard | Experimental |
+|---|---:|---:|
+| Main Profiles - PS5 Base | 4 | 4 |
+| Main Profiles - PS5 Pro | 16 | 17 |
+| Experimental Profiles - PS5 Base | — | 4 |
+| Experimental Profiles - PS5 Pro | — | 6 |
+| Developer & Benchmark - PS5 Pro | — | 7 |
+| Frame Rate | — | 5 |
+| Resolution | — | 8 |
+| Graphics Presets | — | 8 |
+| Advanced Graphics Settings | — | 12 |
+| Upscaling Technology | — | 3 |
+| Visual Enhancements | 7 | 7 |
+| Gameplay and Characters | 4 | 4 |
+| World and Traffic | — | 1 |
+| Cheats and Sandbox | 1 | 1 |
+| Fixes and Utilities | 8 | 8 |
+| **TOTAL** | **40** | **95** |
+
+[Standard full index](#standard-edition) · [Experimental full index](#experimental-edition)
 
 ## Choose a profile
 
@@ -96,34 +128,48 @@ The Base preset implementations come from Criminal and Raul; the independent TAA
 
 ## Standard resolution comparison
 
-![Standard resolution bar chart](docs/resolution-standard.svg)
+![Standard internal resolution table with relative pixel bars](docs/en/resolution-standard-table.svg)
+
+[Original bar chart](docs/resolution-standard.svg)
+
+<details>
+<summary>Accessible numeric table</summary>
 
 | Internal target | Dimensions | Pixels (MP) | Linear scale vs 4K* | Pixels vs 4K | Pixels vs 1440p | Usage |
 |---|---|---:|---:|---:|---:|---|
-| 1440p | 2560 × 1440 | 3.686 | 66.67% | 44.44% | 100.00% | Fidelity |
-| 1296p | 2304 × 1296 | 2.986 | 60.00% | 36.00% | 81.00% | Balanced |
-| 1080p | 1920 × 1080 | 2.074 | 50.00% | 25.00% | 56.25% | Performance |
+| 1440p | 2560×1440 | 3.686 | 66.67% | 44.44% | 100.00% | Fidelity |
+| 1296p | 2304×1296 | 2.986 | 60.00% | 36.00% | 81.00% | Balanced |
+| 1080p | 1920×1080 | 2.074 | 50.00% | 25.00% | 56.25% | Performance |
+
+</details>
 
 1296p contains 44% more pixels than 1080p and 19% fewer than 1440p. 1080p contains 43.75% fewer pixels than 1440p. These are geometric comparisons, not predicted FPS gains.
 
 ## Experimental resolution comparison
 
-![Experimental resolution bar chart](docs/resolution-experimental.svg)
+![Experimental internal resolution table with relative pixel bars](docs/en/resolution-experimental-table.svg)
+
+[Original bar chart](docs/resolution-experimental.svg)
+
+<details>
+<summary>Accessible numeric table</summary>
 
 | Internal target | Dimensions | Pixels (MP) | Linear scale vs 4K* | Pixels vs 4K | Pixels vs 1440p | Usage |
 |---|---|---:|---:|---:|---:|---|
-| 1800p | 3200 × 1800 | 5.760 | 83.33% | 69.44% | 156.25% | Ultra Fidelity |
-| 1728p | 3072 × 1728 | 5.308 | 80.00% | 64.00% | 144.00% | Ultra Fidelity |
-| 1620p | 2880 × 1620 | 4.666 | 75.00% | 56.25% | 126.56% | Fidelity / Ultra Fidelity |
-| 1440p | 2560 × 1440 | 3.686 | 66.67% | 44.44% | 100.00% | Main / benchmark |
-| 1296p | 2304 × 1296 | 2.986 | 60.00% | 36.00% | 81.00% | Main / benchmark |
-| 1188p | 2112 × 1188 | 2.509 | 55.00% | 30.25% | 68.06% | Legacy preset, nominal |
-| 1080p | 1920 × 1080 | 2.074 | 50.00% | 25.00% | 56.25% | Main / benchmark |
-| 956p | 1700 × 956 | 1.625 | 44.26% | 19.59% | 44.09% | Standalone |
-| 900p | 1600 × 900 | 1.440 | 41.67% | 17.36% | 39.06% | Experimental / benchmark |
-| 720p | 1280 × 720 | 0.922 | 33.33% | 11.11% | 25.00% | Experimental / benchmark |
-| 540p | 960 × 540 | 0.518 | 25.00% | 6.25% | 14.06% | Benchmark |
-| 360p | 640 × 360 | 0.230 | 16.67% | 2.78% | 6.25% | Diagnostic benchmark |
+| 1800p | 3200×1800 | 5.760 | 83.33% | 69.44% | 156.25% | Ultra Fidelity |
+| 1728p | 3072×1728 | 5.308 | 80.00% | 64.00% | 144.00% | Ultra Fidelity |
+| 1620p | 2880×1620 | 4.666 | 75.00% | 56.25% | 126.56% | Fidelity / Ultra Fidelity |
+| 1440p | 2560×1440 | 3.686 | 66.67% | 44.44% | 100.00% | Main / benchmark |
+| 1296p | 2304×1296 | 2.986 | 60.00% | 36.00% | 81.00% | Main / benchmark |
+| 1188p | 2112×1188 | 2.509 | 55.00% | 30.25% | 68.06% | Legacy preset, nominal |
+| 1080p | 1920×1080 | 2.074 | 50.00% | 25.00% | 56.25% | Main / benchmark |
+| 956p | 1700×956 | 1.625 | 44.26% | 19.59% | 44.09% | Standalone |
+| 900p | 1600×900 | 1.440 | 41.67% | 17.36% | 39.06% | Experimental / benchmark |
+| 720p | 1280×720 | 0.922 | 33.33% | 11.11% | 25.00% | Experimental / benchmark |
+| 540p | 960×540 | 0.518 | 25.00% | 6.25% | 14.06% | Benchmark |
+| 360p | 640×360 | 0.230 | 16.67% | 2.78% | 6.25% | Diagnostic benchmark |
+
+</details>
 
 *Linear scale uses height relative to 2160p; pixel percentage uses both dimensions. All dimensions are nominal internal targets for a 4K output, not measurements. 956p is the aligned alternative to 960p (1700 × 956), with slightly different aspect ratio due to integer rounding. 1188p is present only in legacy HSgod v1.15 55% presets; it is not a standalone resolution in this release and those legacy scales are not the new aligned implementation. 1440p Output and 1080p Output modify output buffers, not the same thing as internal render resolution. A legacy PS5 1440p-monitor preset retains stock internal scaling; its internal dimensions depend on the active output path.*
 
@@ -148,7 +194,7 @@ The Base preset implementations come from Criminal and Raul; the independent TAA
 
 ## Screenshots and benchmarks
 
-Real screenshots and measured results are welcome. No gameplay screenshots or measured comparative charts are included in this draft; the resolution charts above are mathematical illustrations.
+Real screenshots and measured results are welcome. No gameplay screenshots or measured comparative charts are included in this release; the resolution charts above are mathematical illustrations.
 
 | Planned capture | Configuration | What to compare |
 |---|---|---|
