@@ -13,15 +13,13 @@
       <Line Type="bytes" Address="0x066eadc0" Value="c78790000000d6b9aa3ec78794000000d6b9aa3ec3" />
     </PatchList>
   </Metadata>
-  <Metadata Title="Grand Theft Auto VI - 01 | Main Profiles - PS5 Base" Name="Ultra Performance | 60 FPS | 720p | TAA2U | 120 Hz" Note="Experimental test build. PS5 Base only. 720p nominal internal target at 4K output. TAA2U. Stock Base graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance test; hardware validation pending." Author="ViralDoom (Criminal, Raul, ZiZc3, HSgod)" PatchVer="0.5" AppVer="01.002.001" AppElf="eboot.bin">
+  <Metadata Title="Grand Theft Auto VI - 01 | Main Profiles - PS5 Base" Name="Ultra Performance | Unlocked | 720p | TAA2U | 120 Hz" Note="Experimental test build. PS5 Base only. 720p nominal internal target at 4K output. TAA2U. Stock Base graphics. Unlocked frame rate up to 120 FPS; actual performance varies. Enable forced 120 Hz and verify active 120 Hz output. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance; hardware validation across variants pending." Author="ViralDoom (Criminal, Raul, ZiZc3, HSgod)" PatchVer="0.5" AppVer="01.002.001" AppElf="eboot.bin">
     <PatchList>
-      <Line Type="bytes" Address="0x04373e51" Value="b83c00000090" />
-      <Line Type="bytes" Address="0x044d2be1" Value="b83c0000006690" />
+      <Line Type="bytes" Address="0x04373e51" Value="b87800000090" />
+      <Line Type="bytes" Address="0x044d2be1" Value="b8780000006690" />
       <Line Type="bytes" Address="0x045ec831" Value="9090909090909090" />
       <Line Type="bytes" Address="0x04373ef3" Value="9090909090909090" />
       <Line Type="bytes" Address="0x0afab4a0" Value="3ec3ae39" />
-      <Line Type="bytes" Address="0x04373e57" Value="c605aa7c840a02" />
-      <Line Type="bytes" Address="0x044d2bc8" Value="c605398f6e0a02" />
       <Line Type="bytes" Address="0x066eadc0" Value="c78790000000d6b9aa3ec78794000000d6b9aa3ec3" />
     </PatchList>
   </Metadata>
@@ -125,15 +123,13 @@
       <Line Type="bytes" Address="0x066eadc0" Value="c78790000000d6b9aa3ec78794000000d6b9aa3ec3" />
     </PatchList>
   </Metadata>
-  <Metadata Title="02 | Main Profiles - PS5 Pro" Name="Ultra Performance Base | 60 FPS | 720p | TAA2U | 120 Hz" Note="Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance test; hardware validation pending." Author="ViralDoom (Criminal, Raul, ZiZc3, HSgod)" PatchVer="0.5" AppVer="01.002.001" AppElf="eboot.bin">
+  <Metadata Title="02 | Main Profiles - PS5 Pro" Name="Ultra Performance Base | Unlocked | 720p | TAA2U | 120 Hz" Note="Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. TAA2U. PS5 Base on Pro graphics. Unlocked frame rate up to 120 FPS; actual performance varies. Enable forced 120 Hz and verify active 120 Hz output. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance; hardware validation across variants pending." Author="ViralDoom (Criminal, Raul, ZiZc3, HSgod)" PatchVer="0.5" AppVer="01.002.001" AppElf="eboot.bin">
     <PatchList>
-      <Line Type="bytes" Address="0x04373e51" Value="b83c00000090" />
-      <Line Type="bytes" Address="0x044d2be1" Value="b83c0000006690" />
+      <Line Type="bytes" Address="0x04373e51" Value="b87800000090" />
+      <Line Type="bytes" Address="0x044d2be1" Value="b8780000006690" />
       <Line Type="bytes" Address="0x045ec831" Value="9090909090909090" />
       <Line Type="bytes" Address="0x04373ef3" Value="9090909090909090" />
       <Line Type="bytes" Address="0x0afab4a0" Value="3ec3ae39" />
-      <Line Type="bytes" Address="0x04373e57" Value="c605aa7c840a02" />
-      <Line Type="bytes" Address="0x044d2bc8" Value="c605398f6e0a02" />
       <Line Type="bytes" Address="0x004f3447" Value="8c37ba09" />
       <Line Type="bytes" Address="0x004f348a" Value="4937ba09" />
       <Line Type="bytes" Address="0x004f6e24" Value="affdb909" />
@@ -213,15 +209,13 @@
       <Line Type="bytes" Address="0x066e6bc5" Value="b8d6b9aa3ec5f96ec0eb37" />
     </PatchList>
   </Metadata>
-  <Metadata Title="02 | Main Profiles - PS5 Pro" Name="Ultra Performance Base | 60 FPS | 720p | PSSR | 120 Hz" Note="Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance test; hardware validation pending." Author="ViralDoom (Criminal, Raul, ZiZc3, HSgod)" PatchVer="0.5" AppVer="01.002.001" AppElf="eboot.bin">
+  <Metadata Title="02 | Main Profiles - PS5 Pro" Name="Ultra Performance Base | Unlocked | 720p | PSSR | 120 Hz" Note="Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. PSSR. PS5 Base on Pro graphics. Unlocked frame rate up to 120 FPS; actual performance varies. Enable forced 120 Hz and verify active 120 Hz output. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. Ultra Performance; hardware validation across variants pending." Author="ViralDoom (Criminal, Raul, ZiZc3, HSgod)" PatchVer="0.5" AppVer="01.002.001" AppElf="eboot.bin">
     <PatchList>
-      <Line Type="bytes" Address="0x04373e51" Value="b83c00000090" />
-      <Line Type="bytes" Address="0x044d2be1" Value="b83c0000006690" />
+      <Line Type="bytes" Address="0x04373e51" Value="b87800000090" />
+      <Line Type="bytes" Address="0x044d2be1" Value="b8780000006690" />
       <Line Type="bytes" Address="0x045ec831" Value="9090909090909090" />
       <Line Type="bytes" Address="0x04373ef3" Value="9090909090909090" />
       <Line Type="bytes" Address="0x0afab4a0" Value="3ec3ae39" />
-      <Line Type="bytes" Address="0x04373e57" Value="c605aa7c840a02" />
-      <Line Type="bytes" Address="0x044d2bc8" Value="c605398f6e0a02" />
       <Line Type="bytes" Address="0x01471014" Value="c05bc208" />
       <Line Type="bytes" Address="0x02096653" Value="81050008" />
       <Line Type="bytes" Address="0x03909c44" Value="8fcf7806" />
@@ -258,15 +252,13 @@
       <Line Type="bytes" Address="0x02efc2c9" Value="909090" />
     </PatchList>
   </Metadata>
-  <Metadata Title="02 | Main Profiles - PS5 Pro" Name="Ultra Performance Pro | 60 FPS | 720p | TAA2U | 120 Hz" Note="Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. Ultra Performance test; hardware validation pending." Author="ViralDoom (Criminal, Raul, ZiZc3, HSgod)" PatchVer="0.5" AppVer="01.002.001" AppElf="eboot.bin">
+  <Metadata Title="02 | Main Profiles - PS5 Pro" Name="Ultra Performance Pro | Unlocked | 720p | TAA2U | 120 Hz" Note="Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. TAA2U. Stock Pro graphics preset (no Base preset redirects). Unlocked frame rate up to 120 FPS; actual performance varies. Enable forced 120 Hz and verify active 120 Hz output. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Independent HSgod upscaler switch; preservation of Pro rendering features requires console validation. Ultra Performance; hardware validation across variants pending." Author="ViralDoom (Criminal, Raul, ZiZc3, HSgod)" PatchVer="0.5" AppVer="01.002.001" AppElf="eboot.bin">
     <PatchList>
-      <Line Type="bytes" Address="0x04373e51" Value="b83c00000090" />
-      <Line Type="bytes" Address="0x044d2be1" Value="b83c0000006690" />
+      <Line Type="bytes" Address="0x04373e51" Value="b87800000090" />
+      <Line Type="bytes" Address="0x044d2be1" Value="b8780000006690" />
       <Line Type="bytes" Address="0x045ec831" Value="9090909090909090" />
       <Line Type="bytes" Address="0x04373ef3" Value="9090909090909090" />
       <Line Type="bytes" Address="0x0afab4a0" Value="3ec3ae39" />
-      <Line Type="bytes" Address="0x04373e57" Value="c605aa7c840a02" />
-      <Line Type="bytes" Address="0x044d2bc8" Value="c605398f6e0a02" />
       <Line Type="bytes" Address="0x066eadc0" Value="c78790000000d6b9aa3ec78794000000d6b9aa3ec3" />
       <Line Type="bytes" Address="0x02efc2c9" Value="909090" />
     </PatchList>
@@ -281,15 +273,13 @@
       <Line Type="bytes" Address="0x066e6bc5" Value="b8d6b9aa3ec5f96ec0eb37" />
     </PatchList>
   </Metadata>
-  <Metadata Title="02 | Main Profiles - PS5 Pro" Name="Ultra Performance Pro | 60 FPS | 720p | PSSR | 120 Hz" Note="Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). 60 FPS target, not guaranteed. Enable forced 120 Hz and verify active 120 Hz output. Sync divisor 2. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Ultra Performance test; hardware validation pending." Author="ViralDoom (Criminal, Raul, ZiZc3, HSgod)" PatchVer="0.5" AppVer="01.002.001" AppElf="eboot.bin">
+  <Metadata Title="02 | Main Profiles - PS5 Pro" Name="Ultra Performance Pro | Unlocked | 720p | PSSR | 120 Hz" Note="Experimental test build. PS5 Pro only. 720p nominal internal target at 4K output. PSSR. Stock Pro graphics preset (no Base preset redirects). Unlocked frame rate up to 120 FPS; actual performance varies. Enable forced 120 Hz and verify active 120 Hz output. No explicit sync divisor. Use one complete profile only. Cold launch. Do not stack FPS, resolution, preset or upscaler patches. New untested variant. Ultra Performance; hardware validation across variants pending." Author="ViralDoom (Criminal, Raul, ZiZc3, HSgod)" PatchVer="0.5" AppVer="01.002.001" AppElf="eboot.bin">
     <PatchList>
-      <Line Type="bytes" Address="0x04373e51" Value="b83c00000090" />
-      <Line Type="bytes" Address="0x044d2be1" Value="b83c0000006690" />
+      <Line Type="bytes" Address="0x04373e51" Value="b87800000090" />
+      <Line Type="bytes" Address="0x044d2be1" Value="b8780000006690" />
       <Line Type="bytes" Address="0x045ec831" Value="9090909090909090" />
       <Line Type="bytes" Address="0x04373ef3" Value="9090909090909090" />
       <Line Type="bytes" Address="0x0afab4a0" Value="3ec3ae39" />
-      <Line Type="bytes" Address="0x04373e57" Value="c605aa7c840a02" />
-      <Line Type="bytes" Address="0x044d2bc8" Value="c605398f6e0a02" />
       <Line Type="bytes" Address="0x066e6bc5" Value="b8d6b9aa3ec5f96ec0eb37" />
     </PatchList>
   </Metadata>
@@ -1600,7 +1590,7 @@
       <Line Type="mask" Address="c5 ea 5c d1 c4 e2 79 a9 d1 c4 e3 69 0a ca 09 c5 fa 11 0d 41 de a3 05 c5 fa 10 0d 49" Value="c5f828d19090909090" />
     </PatchList>
   </Metadata>
-  <Metadata Title="08 | Advanced Graphics Settings" Name="Low Local Shadows" Note="Experimental. Forces lowest local-shadow tier. Pattern-based patch; compatibility and unique match must be verified on the target executable." Author="emporeoo" PatchVer="1.0" AppVer="mask" AppElf="eboot.bin">
+  <Metadata Title="08 | Advanced Graphics Settings" Name="Low Local Shadows" Note="Experimental. Forces lowest local-shadow quality tier (no effect if already active). FPS impact untested. Pattern-based patch; verify compatibility and a unique match on the target executable." Author="emporeoo" PatchVer="1.0" AppVer="mask" AppElf="eboot.bin">
     <PatchList>
       <Line Type="mask" Address="48 8d bb b8 22 00 00 4c 89 fe 4c 89 ea e8 39 a2 c3 fe 45 84 f6 74 60 44 8b a3 00 0e 00 00 8a 05 67 97 44 0a 84" Value="c783800c000000000000488dbbb8220000e9d6a800fb" Offset="0x4ff571b" />
       <Line Type="mask" Address="48 8d bb b8 22 00 00 4c 89 fe 4c 89 ea e8 39 a2 c3 fe 45 84 f6 74 60 44 8b a3 00 0e 00 00 8a 05 67 97 44 0a 84" Value="e91657ff049090" />

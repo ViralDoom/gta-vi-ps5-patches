@@ -2,13 +2,15 @@
 
 Maintained by ViralDoom.
 
-## v0.5 — Development / hardware validation pending
+## v0.5 — Ultra Performance (published; validation ongoing)
 
-- Added ten Ultra Performance 720p / 60 FPS target profiles for PS5 and PS5 Pro.
-- Standard: 50 patches, 30 complete profiles, 684 writes.
-- Experimental: 101 patches, 44 complete profiles, 1365 writes; relocated four equivalent 720p profiles instead of duplicating them.
+- Added ten Ultra Performance 720p profiles (60 FPS at 60 Hz; unlocked at 120 Hz) for PS5 and PS5 Pro.
+- Standard: 50 patches, 30 complete profiles, 674 writes.
+- Experimental: 101 patches, 44 complete profiles, 1355 writes; relocated four equivalent 720p profiles instead of duplicating them.
 - Main profile order: family, Base before Pro, TAA2U before PSSR, 60 Hz before 120 Hz.
 - Bilingual four-family diagrams and resolution tables; retained all other v0.4 patches.
+- Preliminary PS5 Pro testing observed peaks near 70 FPS; sustained performance and other configurations are not established.
+- No new cheats or ELF payloads. The v0.5 tag predates the main-branch unlocked synchronization; download the release ZIP assets.
 - Target game remains 01.002.001. Upstream changes under review; no new third-party writes incorporated.
 
 ## v0.4 — Standard & Experimental
