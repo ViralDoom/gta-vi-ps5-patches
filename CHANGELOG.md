@@ -1,4 +1,18 @@
-# Changelog
+# GTA VI Performance Profiles — Changelog
+
+Maintained by ViralDoom.
+
+## Unreleased — Ultra Performance testing
+
+- Project identity changed to GTA VI Performance Profiles; historical version tags are retained.
+- Separate 720p / 60 FPS PS5 Pro Base Graphics test profiles, with PSSR or TAA2U and 60/120 Hz options. Hardware validation pending; not part of released XML editions.
+
+## v0.4 — Standard & Experimental
+
+- Published Standard (40 patches, 20 profiles) and Experimental (95 patches, 38 profiles).
+- Organized profiles into Performance, Balanced and Fidelity families.
+- Added dedicated Pro Graphics variants, seven controlled benchmark resolutions and consolidated resolution controls.
+- Frame-rate targets and high-resolution memory experiments remain subject to hardware validation.
 
 ## v0.3 — Expanded Edition (experimental)
 
