@@ -13,7 +13,7 @@ This is a community graphics, performance and gameplay patch collection. All FPS
 - PS5 or PS5 Pro with an already working, compatible homebrew/payload environment.
 - GTA VI, Title ID PPSA38500, application version 01.002.001. Other versions are not supported by this XML.
 - **Patch Manager payload:** [illusionyy/ps-patch-system](https://github.com/illusionyy/ps-patch-system) — [official payload downloads](https://github.com/illusionyy/ps-patch-system/releases). This is the XML patching system, not the optional general-purpose Payload Manager.
-- Compatible ELF loader or existing payload launcher, FTP access, and a browser on the console or local network.
+- Compatible ELF loader or existing payload launcher, FTP access for transferring the XML, and the console shortcut or a browser on the local network.
 - 120 Hz display for profiles requiring 120 Hz. A 4K output signal is needed for the advertised internal scale targets.
 
 ## Installation and usage
@@ -21,7 +21,21 @@ This is a community graphics, performance and gameplay patch collection. All FPS
 1. Back up your saves and any existing PPSA38500.xml. Fully close the game.
 2. Obtain the PS5 (Prospero) build of PS Patch System from its official releases. Use your working ELF loader (normally port 9021) or compatible payload launcher to start the PS5 payload, such as patch-bundle-loader-prospero.elf. The uncompressed Prospero bundle is an upstream alternative if decompression fails.
 3. Download the versioned ViralDoom XML linked above. Using FTP, place it at `/data/user/patches/xml_prospero/PPSA38500.xml`. Create the directory if necessary; preserve the filename. Do not place native PS5 patches in xml_orbis.
-4. Open Patch Manager in a browser at `http://<PS5-IP>:23900` from a device on the same local network, or `http://127.0.0.1:23900` on the console. The PS5 Media tab shortcut may also be available.
+4. Open Patch Manager using either method below:
+
+   **Method A — Directly on PS5 (recommended)**
+   - After loading the payload, return to the PS5 home screen and switch from Games to Media.
+   - Open the Patch Manager shortcut created by PS Patch System.
+   - To keep it accessible, highlight the shortcut, press Options on the controller, and select **Keep in Home**.
+   - If the shortcut disappears, upstream recommends removing the existing shortcut and loading the payload again.
+
+   **Method B — From a PC, phone or tablet (optional)**
+   - Keep the patch payload running on the PS5 and connect both devices to the same local network.
+   - Find the PS5 IP address under Settings > Network > Connection Status > View Connection Status.
+   - On the other device, open `http://<PS5-IP>:23900` in a browser (for example, `http://192.168.1.100:23900`). Replace the example IP with your console's actual address.
+   - The local console address is `http://127.0.0.1:23900`; do not use that loopback address on your PC.
+   - Both methods access the same patch manager. A PC is not required to select patches from the console.
+   - See the [official PS Patch System usage instructions](https://github.com/illusionyy/ps-patch-system#usage).
 5. Locate GTA VI / PPSA38500 and select one profile for your console model. If the interface does not show the new XML, reload the patch system with the game closed.
 6. Set Force 120 Hz as required by the selected profile and verify the actual display signal. Enable VRR if supported and report whether it is active. Save/apply the patch selection in the manager.
 7. Launch the game and test. To change profiles, fully close the game first, disable the old profile, select the new one, and relaunch.
