@@ -1,6 +1,8 @@
-# ViralDoom — GTA VI Performance & Graphics Patches v0.4
+# GTA VI Performance Profiles — v0.4
 
-**Go beyond 30 FPS. Choose your balance of fluidity, clarity and graphics quality.**
+**Performance. Balanced. Fidelity. Choose your graphics mode.**
+
+Curated, expanded and maintained by **ViralDoom**, powered by community-developed patches.
 
 [![Standard](https://img.shields.io/badge/Standard-40_patches-239b78)](#standard-edition) [![Experimental](https://img.shields.io/badge/Experimental-95_patches-527fc5)](#experimental-edition) ![PS5](https://img.shields.io/badge/PS5_%2F_PS5_Pro-PPSA38500-263447) ![Version](https://img.shields.io/badge/Game-01.002.001-263447)
 
@@ -14,6 +16,12 @@ A community-built XML collection for compatible homebrew-enabled PS5 and PS5 Pro
 | Prioritize fluidity | Balance clarity and speed | Prioritize detail at 40 FPS |
 
 > **Development build:** FPS and resolution are targets, not verified guarantees. Standard is a curated edition, not a certification of stability. The new Pro Graphics profiles, universal resolution patches and high-resolution memory changes still require hardware validation. The collection is intended for offline story-mode testing; back up saves.
+
+## Development: Ultra Performance (720p)
+
+A separate PS5 Pro test build compares 720p / 60 FPS with Base Graphics using PSSR and TAA2U, at 60 Hz or 120 Hz. It is not included in the published v0.4 editions. Its purpose is to measure frame-rate stability against the equivalent 1080p Performance profiles; 60 FPS is a target, not a guarantee.
+
+[Historical v0.3 documentation](docs/versions/v0.3.md) · [v0.4 release](https://github.com/ViralDoom/gta-vi-ps5-patches/releases/tag/v0.4)
 
 ## Contents
 
