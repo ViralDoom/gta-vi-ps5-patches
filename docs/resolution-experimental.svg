@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="674" viewBox="0 0 1000 674" role="img" aria-label="EXPERIMENTAL / Resolution comparison">
+<rect width="1000" height="674" rx="18" fill="#101827"/>
+<text x="30" y="38" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#f3f6fb">EXPERIMENTAL / Resolution comparison</text>
+<text x="30" y="66" font-family="Arial,sans-serif" font-size="15" fill="#aab9ce">Internal pixel count as a percentage of 4K (3840 × 2160) • theoretical, not measured FPS</text>
+<text x="30" y="106" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#f3f6fb">1800p</text>
+<text x="115" y="106" font-family="Arial,sans-serif" font-size="14" fill="#aab9ce">3200 × 1800</text>
+<rect x="250" y="88" width="520" height="25" rx="5" fill="#263347"/>
+<rect x="250" y="88" width="361.11" height="25" rx="5" fill="#e8b76a"/>
+<text x="790" y="106" font-family="Arial,sans-serif" font-size="17" fill="#f3f6fb">69.44%</text>
+<text x="30" y="153" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#f3f6fb">1728p</text>
+<text x="115" y="153" font-family="Arial,sans-serif" font-size="14" fill="#aab9ce">3072 × 1728</text>
+<rect x="250" y="135" width="520" height="25" rx="5" fill="#263347"/>
+<rect x="250" y="135" width="332.80" height="25" rx="5" fill="#e8b76a"/>
+<text x="790" y="153" font-family="Arial,sans-serif" font-size="17" fill="#f3f6fb">64.00%</text>
+<text x="30" y="200" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#f3f6fb">1620p</text>
+<text x="115" y="200" font-family="Arial,sans-serif" font-size="14" fill="#aab9ce">2880 × 1620</text>
+<rect x="250" y="182" width="520" height="25" rx="5" fill="#263347"/>
+<rect x="250" y="182" width="292.50" height="25" rx="5" fill="#e8b76a"/>
+<text x="790" y="200" font-family="Arial,sans-serif" font-size="17" fill="#f3f6fb">56.25%</text>
+<text x="30" y="247" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#f3f6fb">1440p</text>
+<text x="115" y="247" font-family="Arial,sans-serif" font-size="14" fill="#aab9ce">2560 × 1440</text>
+<rect x="250" y="229" width="520" height="25" rx="5" fill="#263347"/>
+<rect x="250" y="229" width="231.11" height="25" rx="5" fill="#b5a0fa"/>
+<text x="790" y="247" font-family="Arial,sans-serif" font-size="17" fill="#f3f6fb">44.44%</text>
+<text x="30" y="294" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#f3f6fb">1296p</text>
+<text x="115" y="294" font-family="Arial,sans-serif" font-size="14" fill="#aab9ce">2304 × 1296</text>
+<rect x="250" y="276" width="520" height="25" rx="5" fill="#263347"/>
+<rect x="250" y="276" width="187.20" height="25" rx="5" fill="#62a5fa"/>
+<text x="790" y="294" font-family="Arial,sans-serif" font-size="17" fill="#f3f6fb">36.00%</text>
+<text x="30" y="341" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#f3f6fb">1188p</text>
+<text x="115" y="341" font-family="Arial,sans-serif" font-size="14" fill="#aab9ce">2112 × 1188</text>
+<rect x="250" y="323" width="520" height="25" rx="5" fill="#263347"/>
+<rect x="250" y="323" width="157.30" height="25" rx="5" fill="#8b9bb2"/>
+<text x="790" y="341" font-family="Arial,sans-serif" font-size="17" fill="#f3f6fb">30.25%</text>
+<text x="30" y="388" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#f3f6fb">1080p</text>
+<text x="115" y="388" font-family="Arial,sans-serif" font-size="14" fill="#aab9ce">1920 × 1080</text>
+<rect x="250" y="370" width="520" height="25" rx="5" fill="#263347"/>
+<rect x="250" y="370" width="130.00" height="25" rx="5" fill="#43c6a4"/>
+<text x="790" y="388" font-family="Arial,sans-serif" font-size="17" fill="#f3f6fb">25.00%</text>
+<text x="30" y="435" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#f3f6fb">956p</text>
+<text x="115" y="435" font-family="Arial,sans-serif" font-size="14" fill="#aab9ce">1700 × 956</text>
+<rect x="250" y="417" width="520" height="25" rx="5" fill="#263347"/>
+<rect x="250" y="417" width="101.89" height="25" rx="5" fill="#8b9bb2"/>
+<text x="790" y="435" font-family="Arial,sans-serif" font-size="17" fill="#f3f6fb">19.59%</text>
+<text x="30" y="482" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#f3f6fb">900p</text>
+<text x="115" y="482" font-family="Arial,sans-serif" font-size="14" fill="#aab9ce">1600 × 900</text>
+<rect x="250" y="464" width="520" height="25" rx="5" fill="#263347"/>
+<rect x="250" y="464" width="90.28" height="25" rx="5" fill="#8b9bb2"/>
+<text x="790" y="482" font-family="Arial,sans-serif" font-size="17" fill="#f3f6fb">17.36%</text>
+<text x="30" y="529" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#f3f6fb">720p</text>
+<text x="115" y="529" font-family="Arial,sans-serif" font-size="14" fill="#aab9ce">1280 × 720</text>
+<rect x="250" y="511" width="520" height="25" rx="5" fill="#263347"/>
+<rect x="250" y="511" width="57.78" height="25" rx="5" fill="#8b9bb2"/>
+<text x="790" y="529" font-family="Arial,sans-serif" font-size="17" fill="#f3f6fb">11.11%</text>
+<text x="30" y="576" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#f3f6fb">540p</text>
+<text x="115" y="576" font-family="Arial,sans-serif" font-size="14" fill="#aab9ce">960 × 540</text>
+<rect x="250" y="558" width="520" height="25" rx="5" fill="#263347"/>
+<rect x="250" y="558" width="32.50" height="25" rx="5" fill="#8b9bb2"/>
+<text x="790" y="576" font-family="Arial,sans-serif" font-size="17" fill="#f3f6fb">6.25%</text>
+<text x="30" y="623" font-family="Arial,sans-serif" font-size="18" font-weight="bold" fill="#f3f6fb">360p</text>
+<text x="115" y="623" font-family="Arial,sans-serif" font-size="14" fill="#aab9ce">640 × 360</text>
+<rect x="250" y="605" width="520" height="25" rx="5" fill="#263347"/>
+<rect x="250" y="605" width="14.44" height="25" rx="5" fill="#8b9bb2"/>
+<text x="790" y="623" font-family="Arial,sans-serif" font-size="17" fill="#f3f6fb">2.78%</text>
+</svg>
