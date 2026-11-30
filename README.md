@@ -4,8 +4,6 @@
 
 **Ultra Performance. Performance. Balanced. Fidelity. Choose your graphics mode.**
 
-Curated, expanded and maintained by **ViralDoom**, powered by community-developed patches.
-
 [![Standard](https://img.shields.io/badge/Standard-50_patches-239b78)](#standard-edition) [![Experimental](https://img.shields.io/badge/Experimental-101_patches-527fc5)](#experimental-edition) ![PS5](https://img.shields.io/badge/PS5_%2F_PS5_Pro-PPSA38500-263447) ![Version](https://img.shields.io/badge/Game-01.002.001-263447)
 
 A community-built XML collection for compatible homebrew-enabled PS5 and PS5 Pro consoles. Choose a complete profile instead of manually combining frame-rate, resolution and graphics patches. Standard keeps the menu focused; Experimental opens the full tuning and benchmark toolkit.
